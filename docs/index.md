@@ -1,13 +1,20 @@
 ---
-title: Home   # Title of the page, which will be displayed in the navigation and the browser title.
-layout: page  # Layout type, usually 'page' for standard pages.
-nav_order: 1  # Order in the navigation menu.
-description:  # A brief description of the page for SEO purposes.
-permalink: /  # Optional: Custom URL for the page. It will serve as the slug. For example, /home/
-created_date:  # Date when the page was created. Should be in YYYY-MM-DD format.
-has_children: False  # Set to True if the page has sub-pages.
+title: "Self-Paced Online Course: Working with Messy Data in OpenRefine"
+layout: "home"
+description: ""
+permalink: "/"  #! Remove this if not the homepage
 ---
 
-# Just the docs template
+# Self-Paced Online Course: Working with Messy Data in OpenRefine
 
-See the <a href="https://mdlutoronto.github.io/jtd-edit-setup/docs/create-new-guide/" target="_blank"> Create a New Guide</a> page to get started with creating your own guide!
+This page provides access to a self\-paced online Quercus course that focuses on data cleaning using OpenRefine.
+
+**Course Description:**
+
+This workshop will provide an introduction to [OpenRefine](https://openrefine.org/), a powerful open source tool for exploring, cleaning and manipulating “messy” data. Through hands\-on activities, using a variety of datasets, participants will learn how to explore and identify patterns in data, normalize data, transform and reshape data, and more.
+
+Self\-enroll in this course with your UTORID. If you don't have one, [contact us](https://mdl.library.utoronto.ca/about/contact-form).
+
+[**COURSE LINK**](https://q.utoronto.ca/enroll/E4JKAW)
+
+Technique: [Cleaning data](/technique/cleaning-data) \| Tools: [OpenRefine](/tools/openrefine)**Date Created:** 2025\-01\-24**Updated:** 2025\-02\-10
