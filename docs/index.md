@@ -3,12 +3,9 @@ title: "Self-Paced Online Course: Working with Messy Data in OpenRefine"
 layout: "home"
 description: "This page provides access to a self-paced online Quercus course that focuses on data cleaning using OpenRefine."
 permalink: "/"  #! Remove this if not the homepage
-staff:
- - name: Kelly Schultz
-   link: https://library.utoronto.ca/staff/kelly-schultz
 maintainer:
- - name: Nick Field
-   link: https://library.utoronto.ca/staff/nick-field
+    - name: Nick Field
+      link: https://library.utoronto.ca/staff/nick-field
 created_date: 2025-01-24
 ---
 
@@ -24,4 +21,4 @@ Self-enroll in this course with your UTORID. If you don't have one, [contact us]
 
 [**COURSE LINK**](https://q.utoronto.ca/enroll/E4JKAW)
 
-**Technique:** [Cleaning data](https://mdlutoronto.github.io/tutorials-search/?technique=Cleaning+data) | **Tools:** [OpenRefine](https://mdlutoronto.github.io/tutorials-search/?tool=OpenRefine)
+**Technique:** [Cleaning data](https://mdlutoronto.github.io/tutorials-search/?technique=Cleaning+data) \| **Tools:** [OpenRefine](https://mdlutoronto.github.io/tutorials-search/?tool=OpenRefine)
